@@ -1,8 +1,8 @@
-**This is the template README. Please update this with project specific content.**
-
 # agent-risking-ui-tests
 
-<SERVICE_NAME> UI journey tests.
+This repository is a starting point for the agent risking UI journeys. It uses
+ScalaTest and Selenium WebDriver, following the structure of
+`agent-registration-ui-tests`. No journey tests have been added yet.
 
 ## Pre-requisites
 
